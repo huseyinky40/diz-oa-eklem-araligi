@@ -1,0 +1,35 @@
+# NDA Data Use Certification: raw/derived participant data and images must not be published.
+data/
+logs/
+.venv/
+__pycache__/
+.DS_Store
+.claude/
+.superpowers/
+.pytest_cache/
+
+# QC sheets show X-rays; per-participant tables, arrays and model weights stay local.
+reports/side_qc*/
+reports/crop_qc*/**/*.jpg
+*.csv
+*.npz
+*.npy
+*.dcm
+*.pt
+*.pth
+*.pkl
+
+# PDFs stay out of git (the reference paper is copyrighted), except the public documents without X-rays.
+*.pdf
+!docs_pdf/*.pdf
+
+# Project report sources: figures with OAI X-ray images and rendered documents
+teslim/
+docs_pdf/*.docx
+docs_pdf/*.html
+
+# Presentation and personal working files
+demo_calistir.sh
+demo_grafikleri/
+demo_cikti/
+*.zip

@@ -34,7 +34,7 @@ Further experiments:
 
 ## Documents
 
-- [`docs_pdf/report_en.pdf`](docs_pdf/report_en.pdf): The project report. The five figures that show OAI X-ray images are removed from this public version, because the NDA data use terms do not allow us to publish them.
+- [`docs_pdf/report_en.pdf`](docs_pdf/report_en.pdf): The project report in academic article format. It contains no OAI X-ray images, because the NDA data use terms do not allow us to publish them.
 - `reports/`: The result report and charts of each experiment.
 - `docs/`: The pre-registered experiment designs (`design/`), the implementation plans (`plans/`) and the research log (`research_log.md`).
 
